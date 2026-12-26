@@ -2,7 +2,7 @@
 
 <p align="center" dir="rtl">مسیر ارتباط اینورترها تا اتاق مانیتورینگ را روی نقشه مشخص کنید و فهرست تجهیزات، دیاگرام و پیشنهاد مالی همان طرح را بگیرید.</p>
 
-<p align="center" dir="rtl"><a href="https://github.com/egh79/SedraTak-Solar-Downloads/releases/download/v1.1.0/SedraTak-Solar-Monitoring-1.1.0-Setup-x64.exe"><img width="286" src="assets/download.png" alt="دانلود مستقیم SedraTak-Solar-Monitoring-1.1.0-Setup-x64.exe"></a></p>
+<p align="center" dir="rtl"><a href="https://github.com/egh79/sedratak-solar-downloads/releases/latest/download/SedraTak-Solar-Monitoring-Setup-x64.exe"><img width="286" src="assets/download.png" alt="دانلود مستقیم SedraTak-Solar-Monitoring-Setup-x64.exe"></a></p>
 
 <p align="center" dir="rtl">ویندوز ۶۴ بیتی &nbsp; · &nbsp; حدود ۴۳ مگابایت &nbsp; · &nbsp; رایگان و آفلاین &nbsp; · &nbsp; بدون نیاز به حساب گیت‌هاب</p>
 
@@ -16,7 +16,7 @@
 <p align="right" dir="rtl"><strong>اگر قبلاً نسخه محلی ۱٫۱ را اجرا کرده‌اید،</strong> پروژه را ذخیره کنید، سرویس قبلی را با <code dir="ltr">stop-local.cmd</code> ببندید و از پوشه داده‌ها پشتیبان بگیرید. هر دو نسخه از یک بانک اطلاعاتی استفاده می‌کنند.</p>
 
 <ol dir="rtl">
-<li>فایل <code dir="ltr">SedraTak-Solar-Monitoring-1.1.0-Setup-x64.exe</code> را باز کنید و مراحل نصب را تا صفحه پایانی ادامه دهید.</li>
+<li>فایل <code dir="ltr">SedraTak-Solar-Monitoring-Setup-x64.exe</code> را باز کنید و مراحل نصب را تا صفحه پایانی ادامه دهید.</li>
 <li>گزینه <code dir="ltr">Open Solar Monitoring</code> را روشن بگذارید و <code dir="ltr">Finish</code> را بزنید. برای دفعات بعد، میانبر <code dir="ltr">SedraTak Solar Monitoring</code> روی دسکتاپ را باز کنید.</li>
 <li>وقتی صفحه «تعریف نیروگاه» در مرورگر باز شد، برنامه آماده است. نشانی <code dir="ltr">127.0.0.1</code> به همین کامپیوتر اشاره دارد. شماره درگاه معمولاً ۳۰۰۱ است و ممکن است تغییر کند.</li>
 </ol>
@@ -118,14 +118,12 @@
 <details>
 <summary dir="rtl"><strong>مشخصات فایل و بررسی دانلود</strong></summary>
 
-<p align="right" dir="rtl">این نصب‌کننده امضای دیجیتال ندارد. برای مقایسه فایل با نسخه منتشرشده، در پوشه دانلود PowerShell را باز کنید و دستور زیر را اجرا کنید. اگر مقدار Hash با مقدار زیر یکسان نیست، فایل را اجرا نکنید.</p>
+<p align="right" dir="rtl">این نصب‌کننده امضای دیجیتال ندارد. در پوشه دانلود، دستور زیر را در PowerShell اجرا کنید. در <a href="https://github.com/egh79/SedraTak-Solar-Downloads/releases/latest">صفحه آخرین انتشار</a>، بخش <code>Assets</code> را باز کنید و مقدار <code>SHA256</code> کنار همین نام فایل را با خروجی دستور مقایسه کنید. اگر این دو یکسان نیستند، فایل را اجرا نکنید.</p>
 
-<pre dir="ltr">Get-FileHash -Algorithm SHA256 .\SedraTak-Solar-Monitoring-1.1.0-Setup-x64.exe</pre>
-
-<pre dir="ltr">D4FE58152844E42444616CF995D2902C5100FFF02C318B8742F08065FF016865</pre>
+<pre dir="ltr">Get-FileHash -Algorithm SHA256 .\SedraTak-Solar-Monitoring-Setup-x64.exe</pre>
 
 </details>
 
 ---
 
-<p align="center" dir="rtl"><a href="https://github.com/egh79/SedraTak-Solar-Downloads/releases/download/v1.1.0/SedraTak-Solar-Monitoring-1.1.0-Setup-x64.exe">دانلود مستقیم SedraTak Solar Monitoring</a> &nbsp; · &nbsp; <a href="https://github.com/egh79">سایر نرم‌افزارهای احسان قادری</a></p>
+<p align="center" dir="rtl"><a href="https://github.com/egh79/sedratak-solar-downloads/releases/latest/download/SedraTak-Solar-Monitoring-Setup-x64.exe">دانلود مستقیم SedraTak Solar Monitoring</a> &nbsp; · &nbsp; <a href="https://github.com/egh79">سایر نرم‌افزارهای احسان قادری</a></p>
