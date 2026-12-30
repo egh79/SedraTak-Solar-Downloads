@@ -1,129 +1,29 @@
-<p align="center"><a href="assets/cover.png"><img width="100%" src="assets/cover.png" alt="سدراتاک | طراحی مانیتورینگ نیروگاه خورشیدی"></a></p>
+<p align="center"><img width="100%" src="assets/cover.png" alt="SedraTak Solar Monitoring | Solar plant network design"></p>
 
-<p align="center" dir="rtl">مسیر ارتباط اینورترها تا اتاق مانیتورینگ را روی نقشه مشخص کنید و فهرست تجهیزات، دیاگرام و پیشنهاد مالی همان طرح را بگیرید.</p>
+<p align="center">Map inverter connections, measure cable routes and prepare equipment lists and quotes.</p>
 
-<p align="center" dir="rtl"><a href="https://github.com/egh79/sedratak-solar-downloads/releases/latest/download/SedraTak-Solar-Monitoring-Setup-x64.exe"><img width="286" src="assets/download.png" alt="دانلود مستقیم SedraTak-Solar-Monitoring-Setup-x64.exe"></a></p>
+<p align="center"><a href="https://github.com/egh79/sedratak-solar-downloads/releases/latest/download/SedraTak-Solar-Monitoring-Setup-x64.exe"><img width="250" src="assets/download.png" alt="Download SedraTak Solar Monitoring for Windows"></a></p>
 
-<p align="center" dir="rtl">ویندوز ۶۴ بیتی &nbsp; · &nbsp; حدود ۴۳ مگابایت &nbsp; · &nbsp; رایگان و آفلاین &nbsp; · &nbsp; بدون نیاز به حساب گیت‌هاب</p>
+<p align="center">Free · Windows 64-bit · Works offline · Persian interface · <a href="https://github.com/egh79/SedraTak-Solar-Downloads/releases">Release notes</a></p>
 
-<p align="center" dir="rtl"><a href="https://github.com/egh79/SedraTak-Solar-Downloads/releases/latest">تغییرات نسخه‌ها</a> &nbsp; / &nbsp; <a href="#install">نصب</a> &nbsp; / &nbsp; <a href="#start">اولین پروژه</a> &nbsp; / &nbsp; <a href="#output">دریافت خروجی</a> &nbsp; / &nbsp; <a href="#help">پرسش‌های متداول</a></p>
+## Quick start
 
-<a name="install"></a>
-<h2 align="right" dir="rtl">نصب و اجرای سولار مانیتورینگ</h2>
+1. Run `SedraTak-Solar-Monitoring-Setup-x64.exe`. Open **Solar Monitoring** from the desktop.
+2. Enter the project name, an Iranian mobile number and the number of inverters and stations. Save the project.
+3. Place the equipment, draw the cable routes and set the scale.
+4. Review cable lengths and equipment counts. Export a diagram, a parts list or a quote.
 
-<p align="right" dir="rtl">برای تهیه گزارش PDF، مرورگر <bdi>Edge</bdi> یا <bdi>Chrome</bdi> باید روی کامپیوتر نصب باشد. برنامه روی همان دستگاه اجرا می‌شود و به سرور جداگانه یا نصب <bdi>Node.js</bdi> نیاز ندارد.</p>
+![Example network with 12 inverters, three stations and one control room](assets/network.svg)
 
-<p align="right" dir="rtl"><strong>اگر قبلاً نسخه محلی ۱٫۱ را اجرا کرده‌اید،</strong> پروژه را ذخیره کنید، سرویس قبلی را با <code dir="ltr">stop-local.cmd</code> ببندید و از پوشه داده‌ها پشتیبان بگیرید. هر دو نسخه از یک بانک اطلاعاتی استفاده می‌کنند.</p>
+**App screenshots** · [Project setup](assets/station.png) · [Layout](assets/layout.png) · [Equipment list](assets/mto.png) · [Export options](assets/unpriced.png)
 
-<ol dir="rtl">
-<li>فایل <code dir="ltr">SedraTak-Solar-Monitoring-Setup-x64.exe</code> را باز کنید و مراحل نصب را تا صفحه پایانی ادامه دهید.</li>
-<li>گزینه <code dir="ltr">Open Solar Monitoring</code> را روشن بگذارید و <code dir="ltr">Finish</code> را بزنید. برای دفعات بعد، میانبر <code dir="ltr">SedraTak Solar Monitoring</code> روی دسکتاپ را باز کنید.</li>
-<li>وقتی صفحه «تعریف نیروگاه» در مرورگر باز شد، برنامه آماده است. نشانی <code dir="ltr">127.0.0.1</code> به همین کامپیوتر اشاره دارد. شماره درگاه معمولاً ۳۰۰۱ است و ممکن است تغییر کند.</li>
-</ol>
-
-<a name="start"></a>
-<h2 align="right" dir="rtl">اولین پروژه | نیروگاه ۳ مگاواتی</h2>
-
-<p align="right" dir="rtl">در این مثال ۱۲ اینورتر را به ۳ ایستگاه STS متصل می‌کنیم. اگر فقط فهرست اولیه تجهیزات را می‌خواهید، بعد از ذخیره پروژه مستقیماً «محاسبه پیشنهاد فنی و مالی» را بزنید. برای محاسبه متراژ کابل، جانمایی را هم انجام دهید.</p>
-
-<h3 align="right" dir="rtl">۱. مشخصات نیروگاه را ثبت کنید</h3>
-
-<p align="right" dir="rtl">نام پروژه و شماره همراه ایران را وارد کنید. شهر و ظرفیت اختیاری‌اند. تعداد اینورتر و STS را بنویسید و <strong>ذخیره پروژه</strong> را بزنید. اگر ایستگاه ندارید، برای STS صفر وارد کنید. کادر خالی یعنی تعداد هنوز مشخص نیست.</p>
-
-<p align="center"><a href="assets/station.png"><img width="100%" src="assets/station.png" alt="فرم تعریف نیروگاه نمونه در یزد با ظرفیت ۳ مگاوات، ۱۲ اینورتر و ۳ ایستگاه"></a></p>
-
-<p align="right" dir="rtl">برای اصلاح اطلاعات از «پروژه‌های من» پروژه را باز کنید و در پایان «ذخیره تغییرات» را بزنید. اگر قبلاً نقشه کشیده‌اید، تعداد تجهیزات را روی خود نقشه تغییر دهید تا چیدمان حفظ شود.</p>
-
-<h3 align="right" dir="rtl">۲. مسیرها را رسم کنید و مقیاس بدهید</h3>
-
-<p align="right" dir="rtl">بعد از ذخیره هر دو تعداد، روی <strong>جانمایی و ترسیم مسیرها</strong> بزنید. در تصویر زیر هر ایستگاه به چهار اینورتر وصل است. خط سبز مسیر RS485 و خط آبی ارتباط شبکه روی فیبر را نشان می‌دهد.</p>
-
-<p align="center"><a href="assets/layout.png"><img width="100%" src="assets/layout.png" alt="اتاق مانیتورینگ و سه شاخه ارتباطی روی نقشه با مقیاس ده متر برای هر خانه"></a></p>
-
-<ol dir="rtl">
-<li>نماد هر تجهیز را به محل نصب بکشید. برای افزودن تجهیز، آن را از نوار کناری انتخاب کنید و روی محل موردنظر بزنید.</li>
-<li>برای رسم مسیر جدید، «اتصال دستی» را انتخاب کنید و به ترتیب روی مبدأ و مقصد بزنید. برای ایجاد پیچ در مسیر، وسط خط را بکشید. با راست‌کلیک روی خط می‌توانید نوع ارتباط را تغییر دهید.</li>
-<li>در «مقیاس جانمایی» طول واقعی هر خانه را به متر وارد کنید. در این مثال هر خانه ۱۰ متر است. تا زمانی که کنار طول مسیر علامت ≈ می‌بینید، طول تقریبی است و در فهرست خرید لحاظ نمی‌شود.</li>
-<li>پس از نمایش «ذخیره شد»، <strong>محاسبه پیشنهاد فنی و مالی</strong> را بزنید. اگر مسیری قرمز است، اتصال تجهیزات به اتاق را بررسی کنید.</li>
-</ol>
-
-<h3 align="right" dir="rtl">۳. سهم تأمین تجهیزات را کنترل کنید</h3>
-
-<p align="right" dir="rtl">در «تعهد سدراتاک» و «تعهد کارفرما» روی شرح هر قلم بزنید تا تعداد و محل مصرف آن را ببینید. برای بررسی مجموع دو بخش، «کل تجهیزات نیروگاه» را انتخاب کنید.</p>
-
-<p align="center"><a href="assets/mto.png"><img width="100%" src="assets/mto.png" alt="متره کابل‌ها و تفکیک فهرست تجهیزات بر اساس تعهد تأمین"></a></p>
-
-<p align="right" dir="rtl">اگر دکمه <strong>ثبت طرح و فعال‌سازی خروجی</strong> را می‌بینید، آن را بزنید. پیش از سفارش، طول مسیرها و مشخصات تجهیزات را با شرایط واقعی سایت تطبیق دهید.</p>
-
-<a name="output"></a>
-<h2 align="right" dir="rtl">دریافت پیشنهاد فنی و مالی</h2>
-
-<p align="right" dir="rtl"><strong>گزارش فنی</strong> — «دریافت پیشنهاد فنی» را بزنید تا گزارش PDF شامل دیاگرام ارتباطی و جانمایی طرح ذخیره شود.</p>
-
-<p align="right" dir="rtl"><strong>فهرست خرید بدون مبلغ</strong> — «دریافت پیشنهاد مالی» را باز کنید و در زبانه «بدون قیمت»، روی «دریافت لیست بدون قیمت» بزنید. حتی اگر هنوز بانک قیمت را تکمیل نکرده‌اید می‌توانید این فایل را بگیرید.</p>
-
-<p align="center"><a href="assets/unpriced.png"><img width="100%" src="assets/unpriced.png" alt="پنجره دریافت فهرست بدون قیمت و پیش‌فاکتورهای دلاری و ریالی"></a></p>
-
-<p align="right" dir="rtl"><strong>پیش‌فاکتور دلاری یا ریالی</strong> — زبانه ارز موردنظر را باز کنید، مقادیر و مبالغ را کنترل کنید و دکمه دریافت پیش‌فاکتور را بزنید. این خروجی‌ها بر مبنای اقلام «تعهد سدراتاک» هستند. اگر قیمت بعضی اقلام ثبت نشده باشد، پیش‌فاکتور فقط اقلام قیمت‌دار را پوشش می‌دهد. برای محاسبه هزینه راه‌اندازی نرم‌افزار، ظرفیت نیروگاه را به مگاوات وارد کنید. برای تبدیل مبالغ بین ریال و دلار، نرخ معتبر لازم است.</p>
-
-<a name="help"></a>
-<h2 align="right" dir="rtl">پرسش‌های متداول</h2>
+Use Edge or Chrome for PDF reports. Before updating, save your work, run **Stop Solar Monitoring** from the Start menu and back up `%LOCALAPPDATA%\Sedratak\SolarDesigner-V1.1`.
 
 <details>
-<summary dir="rtl"><strong>چطور قیمت فروش و نرخ ارز را ثبت کنم؟</strong></summary>
+<summary>Check the installer</summary>
 
-<ol dir="rtl">
-<li>در منوی Start ویندوز، پوشه <code dir="ltr">SedraTak Solar</code> را باز کنید. در اولین استفاده مدیریتی، <code dir="ltr">Set local admin password</code> را اجرا و یک رمز ۱۲ تا ۱۲۸ کاراکتری را دو بار وارد کنید. تغییر رمز، نشست‌های قبلی مدیر را می‌بندد.</li>
-<li>در برنامه روی نماد کاربر بزنید و با نام <code dir="ltr">admin</code> و همان رمز وارد شوید. در «بانک تجهیزات» کد قلم را باز کنید، قیمت خرید دلاری و ضریب فروش را بررسی کنید، وضعیت را «فعال» کنید و ذخیره کنید.</li>
-<li>برای اصلاح گروهی، از «دریافت اکسل» و «ورود از اکسل» استفاده کنید. قبل از تأیید، پیش‌نمایش تغییرات را کنترل کنید. اکسل مدیر ممکن است قیمت‌های داخلی داشته باشد و برای ارسال به مشتری مناسب نیست.</li>
-<li>در بخش «نرخ ارز»، «نرخ جدید» را بزنید. مبلغ را به <strong>ریال برای یک دلار</strong> وارد کنید. تاریخ مبنا و اعتبار نرخ را کنترل کنید، نرخ را ذخیره کنید و پروژه را دوباره باز کنید.</li>
-</ol>
-
-<p align="right" dir="rtl">هرکس به همین حساب ویندوز دسترسی داشته باشد می‌تواند رمز مدیر محلی را تغییر دهد. در رایانه مشترک از حساب ویندوز جداگانه استفاده کنید.</p>
+The installer is unsigned. Run `Get-FileHash .\SedraTak-Solar-Monitoring-Setup-x64.exe -Algorithm SHA256` in PowerShell from your Downloads folder. Compare the result with the file’s SHA-256 on the [latest release](https://github.com/egh79/SedraTak-Solar-Downloads/releases/latest). If they differ, do not run the file.
 
 </details>
 
-<details>
-<summary dir="rtl"><strong>چرا طول کابل‌ها در فهرست خرید نیست یا جمع آن‌ها با طول خط فرق دارد؟</strong></summary>
-
-<p align="right" dir="rtl">مقیاس هر خانه را ثبت کنید. بزرگ‌نمایی نقشه مقیاس را تغییر نمی‌دهد. یک مسیر ترسیمی ممکن است نماینده چند کابل باشد. عدد روی خط طول مسیر را نشان می‌دهد و در متره، تعداد کابل‌های عبوری هم لحاظ می‌شود.</p>
-
-</details>
-
-<details>
-<summary dir="rtl"><strong>چرا پروژه قبلی را نمی‌بینم؟</strong></summary>
-
-<p align="right" dir="rtl">با همان حساب ویندوز، همان مرورگر و همان پروفایل به «پروژه‌های من» برگردید. دسترسی مهمان به کوکی مرورگر وابسته است. پاک کردن کوکی یا بستن پنجره خصوصی ممکن است دسترسی را قطع کند. مدیر محلی می‌تواند فهرست همه پروژه‌ها را بررسی کند.</p>
-
-</details>
-
-<details>
-<summary dir="rtl"><strong>چطور برنامه را ببندم و پشتیبان بگیرم؟</strong></summary>
-
-<p align="right" dir="rtl">بستن زبانه مرورگر سرویس را متوقف نمی‌کند. پروژه را ذخیره کنید و از پوشه <code dir="ltr">SedraTak Solar</code> در منوی Start، فرمان <code dir="ltr">Stop Solar Monitoring</code> را اجرا کنید. وقتی همه نسخه‌ها متوقف شدند، نشانی زیر را در File Explorer وارد کنید و تمام پوشه را در محلی خصوصی کپی کنید.</p>
-
-<pre dir="ltr">%LOCALAPPDATA%\Sedratak\SolarDesigner-V1.1</pre>
-
-<p align="right" dir="rtl">برای حذف برنامه، پس از تهیه پشتیبان در تنظیمات ویندوز، <code dir="ltr">SedraTak Solar Monitoring</code> را از فهرست برنامه‌های نصب‌شده حذف کنید. داده‌های پروژه در پوشه جداگانه باقی می‌مانند.</p>
-
-</details>
-
-<details>
-<summary dir="rtl"><strong>اگر برنامه باز نشد یا PDF ساخته نشد چه کنم؟</strong></summary>
-
-<p align="right" dir="rtl">سرویس را متوقف کنید و دوباره از میانبر دسکتاپ وارد شوید. برای PDF نصب بودن Edge یا Chrome را بررسی کنید. اگر راه‌اندازی همچنان ناموفق بود، گزارش <code dir="ltr">local.log</code> را در پوشه داده‌ها بررسی کنید.</p>
-
-</details>
-
-<details>
-<summary dir="rtl"><strong>مشخصات فایل و بررسی دانلود</strong></summary>
-
-<p align="right" dir="rtl">این نصب‌کننده امضای دیجیتال ندارد. در پوشه دانلود، دستور زیر را در PowerShell اجرا کنید. در <a href="https://github.com/egh79/SedraTak-Solar-Downloads/releases/latest">صفحه آخرین انتشار</a>، بخش <code>Assets</code> را باز کنید و مقدار <code>SHA256</code> کنار همین نام فایل را با خروجی دستور مقایسه کنید. اگر این دو یکسان نیستند، فایل را اجرا نکنید.</p>
-
-<pre dir="ltr">Get-FileHash -Algorithm SHA256 .\SedraTak-Solar-Monitoring-Setup-x64.exe</pre>
-
-</details>
-
----
-
-<p align="center" dir="rtl"><a href="https://github.com/egh79/sedratak-solar-downloads/releases/latest/download/SedraTak-Solar-Monitoring-Setup-x64.exe">دانلود مستقیم SedraTak Solar Monitoring</a> &nbsp; · &nbsp; <a href="https://github.com/egh79">سایر نرم‌افزارهای احسان قادری</a></p>
+[Download the latest version](https://github.com/egh79/sedratak-solar-downloads/releases/latest/download/SedraTak-Solar-Monitoring-Setup-x64.exe) · [More projects](https://github.com/egh79)

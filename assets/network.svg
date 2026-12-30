@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="474" viewBox="0 0 1120 474">
+<title>Sample solar monitoring network with 12 inverters and 3 stations</title>
+<defs><pattern id="g" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" stroke="#264155" stroke-width="1" fill="none"/></pattern></defs>
+<rect width="1120" height="474" rx="17" fill="#0d1d2b"/><rect width="1120" height="474" fill="url(#g)" rx="17"/>
+<g font-family="Arial,sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#dbf4ff">
+<g transform="translate(0 84)">
+<path d="M147 129L325 0" stroke="#7ebaf7" stroke-width="3" stroke-dasharray="10 6"/>
+<path d="M325 0H1005" stroke="#47dfc8" stroke-width="3"/>
+<rect x="290" y="-35" width="70" height="70" rx="12" fill="#362d23" stroke="#ffbf66" stroke-width="2.5"/>
+<path d="M305 18V-9L325 -21L345 -9V18ZM313 18V-5H337V18M313 3H337M313 10H337" fill="none" stroke="#ffbf66" stroke-width="3"/>
+<text x="325" y="59" fill="#ffcf8b">STS 01</text>
+<g transform="translate(501 0)"><rect x="-29" y="-29" width="58" height="58" rx="10" fill="#0c333e" stroke="#47dfc8" stroke-width="2.5"/>
+<path d="M-19 0Q-10 -29 0 0T19 0" stroke="#74f8df" stroke-width="3" fill="none"/>
+<text y="55">INV 01</text></g><g transform="translate(669 0)"><rect x="-29" y="-29" width="58" height="58" rx="10" fill="#0c333e" stroke="#47dfc8" stroke-width="2.5"/>
+<path d="M-19 0Q-10 -29 0 0T19 0" stroke="#74f8df" stroke-width="3" fill="none"/>
+<text y="55">INV 02</text></g><g transform="translate(837 0)"><rect x="-29" y="-29" width="58" height="58" rx="10" fill="#0c333e" stroke="#47dfc8" stroke-width="2.5"/>
+<path d="M-19 0Q-10 -29 0 0T19 0" stroke="#74f8df" stroke-width="3" fill="none"/>
+<text y="55">INV 03</text></g><g transform="translate(1005 0)"><rect x="-29" y="-29" width="58" height="58" rx="10" fill="#0c333e" stroke="#47dfc8" stroke-width="2.5"/>
+<path d="M-19 0Q-10 -29 0 0T19 0" stroke="#74f8df" stroke-width="3" fill="none"/>
+<text y="55">INV 04</text></g>
+</g><g transform="translate(0 213)">
+<path d="M147 0L325 0" stroke="#7ebaf7" stroke-width="3" stroke-dasharray="10 6"/>
+<path d="M325 0H1005" stroke="#47dfc8" stroke-width="3"/>
+<rect x="290" y="-35" width="70" height="70" rx="12" fill="#362d23" stroke="#ffbf66" stroke-width="2.5"/>
+<path d="M305 18V-9L325 -21L345 -9V18ZM313 18V-5H337V18M313 3H337M313 10H337" fill="none" stroke="#ffbf66" stroke-width="3"/>
+<text x="325" y="59" fill="#ffcf8b">STS 02</text>
+<g transform="translate(501 0)"><rect x="-29" y="-29" width="58" height="58" rx="10" fill="#0c333e" stroke="#47dfc8" stroke-width="2.5"/>
+<path d="M-19 0Q-10 -29 0 0T19 0" stroke="#74f8df" stroke-width="3" fill="none"/>
+<text y="55">INV 05</text></g><g transform="translate(669 0)"><rect x="-29" y="-29" width="58" height="58" rx="10" fill="#0c333e" stroke="#47dfc8" stroke-width="2.5"/>
+<path d="M-19 0Q-10 -29 0 0T19 0" stroke="#74f8df" stroke-width="3" fill="none"/>
+<text y="55">INV 06</text></g><g transform="translate(837 0)"><rect x="-29" y="-29" width="58" height="58" rx="10" fill="#0c333e" stroke="#47dfc8" stroke-width="2.5"/>
+<path d="M-19 0Q-10 -29 0 0T19 0" stroke="#74f8df" stroke-width="3" fill="none"/>
+<text y="55">INV 07</text></g><g transform="translate(1005 0)"><rect x="-29" y="-29" width="58" height="58" rx="10" fill="#0c333e" stroke="#47dfc8" stroke-width="2.5"/>
+<path d="M-19 0Q-10 -29 0 0T19 0" stroke="#74f8df" stroke-width="3" fill="none"/>
+<text y="55">INV 08</text></g>
+</g><g transform="translate(0 342)">
+<path d="M147 -129L325 0" stroke="#7ebaf7" stroke-width="3" stroke-dasharray="10 6"/>
+<path d="M325 0H1005" stroke="#47dfc8" stroke-width="3"/>
+<rect x="290" y="-35" width="70" height="70" rx="12" fill="#362d23" stroke="#ffbf66" stroke-width="2.5"/>
+<path d="M305 18V-9L325 -21L345 -9V18ZM313 18V-5H337V18M313 3H337M313 10H337" fill="none" stroke="#ffbf66" stroke-width="3"/>
+<text x="325" y="59" fill="#ffcf8b">STS 03</text>
+<g transform="translate(501 0)"><rect x="-29" y="-29" width="58" height="58" rx="10" fill="#0c333e" stroke="#47dfc8" stroke-width="2.5"/>
+<path d="M-19 0Q-10 -29 0 0T19 0" stroke="#74f8df" stroke-width="3" fill="none"/>
+<text y="55">INV 09</text></g><g transform="translate(669 0)"><rect x="-29" y="-29" width="58" height="58" rx="10" fill="#0c333e" stroke="#47dfc8" stroke-width="2.5"/>
+<path d="M-19 0Q-10 -29 0 0T19 0" stroke="#74f8df" stroke-width="3" fill="none"/>
+<text y="55">INV 10</text></g><g transform="translate(837 0)"><rect x="-29" y="-29" width="58" height="58" rx="10" fill="#0c333e" stroke="#47dfc8" stroke-width="2.5"/>
+<path d="M-19 0Q-10 -29 0 0T19 0" stroke="#74f8df" stroke-width="3" fill="none"/>
+<text y="55">INV 11</text></g><g transform="translate(1005 0)"><rect x="-29" y="-29" width="58" height="58" rx="10" fill="#0c333e" stroke="#47dfc8" stroke-width="2.5"/>
+<path d="M-19 0Q-10 -29 0 0T19 0" stroke="#74f8df" stroke-width="3" fill="none"/>
+<text y="55">INV 12</text></g>
+</g>
+<rect x="67" y="173" width="82" height="80" rx="15" fill="#112f53" stroke="#7ebaf7" stroke-width="3"/>
+<path d="M84 193H132V225H84ZM108 225V234M94 234H122" stroke="#acd3ff" stroke-width="3" fill="none"/>
+<text x="108" y="282">Control room</text>
+<path d="M414 441h52" stroke="#7ebaf7" stroke-width="3" stroke-dasharray="10 6"/><text x="502" y="447">Fiber</text>
+<path d="M582 441h52" stroke="#47dfc8" stroke-width="3"/><text x="682" y="447">RS485</text>
+</g></svg>
